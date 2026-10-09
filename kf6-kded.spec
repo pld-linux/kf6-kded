@@ -1,19 +1,19 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeframever	6.30
+%define		kdeframever	6.31
 %define		qtver		5.15.2
 %define		kfname		kded
 
 Summary:	Central daemon of KDE work spaces
 Summary(pl.UTF-8):	Centralny demon przestrzeni roboczych KDE
 Name:		kf6-%{kfname}
-Version:	6.30.0
+Version:	6.31.0
 Release:	1
 License:	LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/frameworks/%{kdeframever}/%{kfname}-%{version}.tar.xz
-# Source0-md5:	e848068f11c88910ec788cad854129fe
+# Source0-md5:	f3994c16ad6194fa4a84f6c893a631b1
 URL:		https://kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel >= %{qtver}
@@ -114,12 +114,14 @@ rm -rf $RPM_BUILD_ROOT
 %{systemduserunitdir}/plasma-kded6.service
 %{_mandir}/ca/man8/kded6.8*
 %{_mandir}/ca@valencia/man8/kded6.8*
+%{_mandir}/de/man8/kded6.8*
 %{_mandir}/es/man8/kded6.8*
 %{_mandir}/fr/man8/kded6.8*
 %{_mandir}/it/man8/kded6.8*
 %{_mandir}/man8/kded6.8*
 %{_mandir}/nl/man8/kded6.8*
 %{_mandir}/pt_BR/man8/kded6.8*
+%{_mandir}/ru/man8/kded6.8*
 %{_mandir}/sl/man8/kded6.8*
 %{_mandir}/tr/man8/kded6.8*
 %{_mandir}/uk/man8/kded6.8*
